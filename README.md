@@ -1,3 +1,5 @@
+[![M8ven Score](https://m8ven.ai/badge/mcp/apumiaaifund/hood-guard-demo)](https://m8ven.ai/mcp/apumiaaifund/hood-guard-demo?s=readme)
+
 ---
 project: hood-guard
 category: Vertical B2B SaaS & NFPA 96 Commercial Kitchen Fire Compliance
